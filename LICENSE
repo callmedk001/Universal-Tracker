@@ -1,0 +1,68 @@
+Universal Tracker — Custom Proprietary Software Licence
+All Rights Reserved
+
+Copyright (c) 2026 Dineshkumar M M. All rights reserved.
+
+1. Scope
+This Licence governs the original source code, documentation, branding assets,
+and other original materials of Universal Tracker (collectively, the
+"Software") authored by and belonging to Dineshkumar M M ("Copyright Owner").
+
+2. Limited Permission for Viewing and Evaluation
+Because this repository is made publicly visible on GitHub, you are granted a
+limited, non-exclusive, revocable, non-transferable permission solely to view
+and evaluate the Software for personal, non-commercial inspection, learning,
+or review purposes, and to exercise any rights strictly required by GitHub's
+Terms of Service (such as viewing or forking solely as permitted by those
+terms). This permission does not constitute a licence to use, exploit, or
+distribute the Software in any other way.
+
+3. Restrictions
+Except as expressly permitted by Section 2, applicable mandatory law, or
+GitHub's Terms of Service, you may NOT, without the prior written permission
+of the Copyright Owner:
+  a. Copy, reproduce, or store the Software or any substantial portion of it;
+  b. Modify, adapt, translate, or create derivative works based on the
+     Software;
+  c. Distribute, publish, transmit, or redistribute the Software in source or
+     compiled form;
+  d. Sell, resell, rent, lease, lend, or otherwise commercially exploit the
+     Software;
+  e. Sublicense, assign, or transfer any rights in the Software to any third
+     party; or
+  f. Remove, alter, or obscure any copyright, trademark, attribution, or
+     proprietary notices contained in the Software.
+
+4. Ownership and Intellectual Property
+The Software is licensed, not sold. Dineshkumar M M retains all right, title,
+and interest, including all intellectual property rights, in and to the
+original Software and all copies thereof. No rights are granted by implication,
+estoppel, or otherwise except as expressly stated in this Licence.
+
+5. Third-Party Components
+The Software incorporates or depends upon third-party libraries, frameworks,
+and SDKs (including, without limitation, AndroidX, Jetpack Compose, Kotlin,
+Dagger Hilt, Room, WorkManager, Firebase, kotlinx.serialization, and JUnit).
+This Licence applies solely to the Copyright Owner's original work. All
+third-party components remain the property of their respective owners and
+continue to be governed by their own licences, copyright notices, and
+attribution requirements. Nothing in this Licence is intended to restrict
+rights granted under those third-party licences or to replace any required
+third-party notices.
+
+6. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT.
+
+7. Limitation of Liability
+IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE VIEWING,
+EVALUATION, OR OTHER USE OF THE SOFTWARE, INCLUDING ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES.
+
+8. Termination
+Any rights or permissions granted under Section 2 terminate automatically
+without notice if you fail to comply with any term of this Licence.
